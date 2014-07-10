@@ -1,6 +1,6 @@
 # Welcome to the Film_bearbeiten_-_attending_motion_picture wiki!
 
-## Film_bearbeiten
+## Film bearbeiten / attending motion pictures
 
 Mit diesem Skript kann man einen Film bearbeiten, wie zum Beispiel Werbung raus schneiden, das Bildformat ändern, schwarze Ränder entfernen, BluRay ähnlichen AVC-Code erzeugen und andere nützliche Dinge.
 
