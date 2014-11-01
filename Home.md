@@ -33,6 +33,7 @@ Die Option „-std“ formt die Bildpunkte in ein quadratischen Format um, das i
     /home/bin/film_bearbeiten.sh -rein Test.mkv -raus CCC12 -progress -quad -skal 214x120 -anr 1,7
 
 In diesem Beispiel haben wir eine Film im 16/9-Format vorliegt, bei dem die Kreise in der weise breit gezogen sind, dass man sie nur dann als runde Kreise erkennen würde, wenn man den Film im 13,5/9-Format abgespielen würde. Zwei funktionierende Kommandozeilen sind hier zu sehen:
+
     /home/bin/film_bearbeiten.sh -rein roher_film.avi -raus feriger_film -schnitt 159.5-269 -idar 27/18 -std
     /home/bin/film_bearbeiten.sh -rein roher_film.avi -raus feriger_film -schnitt 159.5-269 -idar 1,5 -std
 
