@@ -32,12 +32,17 @@ Die Option „-std“ formt die Bildpunkte in ein quadratischen Format um, das i
     /home/bin/film_bearbeiten.sh -rein Test.mkv -raus CCC11 -skal 720x512 -crop 202,200,0,2
     /home/bin/film_bearbeiten.sh -rein Test.mkv -raus CCC12 -progress -quad -skal 214x120 -anr 1,7
 
+Beim Einsatz der CROP-Option möchte man am Ende nur einen Ausschnitt vom Gesamtbild erhalten. Meistens setzt man diese Option ein, um lästige schwarze Streifen vom Bildrand zu entfernen.
+Die CROP-Parameter sind wie folgt zu verstehen. Es handelt sich um 4 Zahlen mit folgender Bedeutung:
+
+    1. Zahl: Breite des Bildausschnittes
+    2. Zahl: Höhe des Bildausschnittes
+    3. Zahl: Abstand des Bildausschnittes zum linken Rand des Gesamtbildes
+    4. Zahl: Abstand des Bildausschnittes zum oberen Rand des Gesamtbildes
+
 In diesem Beispiel haben wir eine Film im 16/9-Format vorliegt, bei dem die Kreise in der weise breit gezogen sind, dass man sie nur dann als runde Kreise erkennen würde, wenn man den Film im 13,5/9-Format abgespielen würde. Zwei funktionierende Kommandozeilen sind hier zu sehen:
 
     /home/bin/film_bearbeiten.sh -rein roher_film.avi -raus feriger_film -schnitt 159.5-269 -idar 27/18 -std
-    /home/bin/film_bearbeiten.sh -rein roher_film.avi -raus feriger_film -schnitt 159.5-269 -idar 1,5 -std
-
-Hierzu ist noch zu sagen, dass nur "27/18" und "1,5" funktionieren, nicht aber "13.5/9", "13,5/9" und "1.5".
 
 Noch gibt es möglicherweise ein paar Rechenfehler, bei der Bildformatsberechnung. Deshalb kann es sein, dass in einigen Fällen die Kreise beim Ergebnis nicht immer rund geblieben sind, dann muss man etwas genauere Angaben bei der Eingabe machen (z.B.: „-idar“, „-ipar“, „-odar“, „-opar“). Das wird aber in späteren Versionen ausgebessert.
 
