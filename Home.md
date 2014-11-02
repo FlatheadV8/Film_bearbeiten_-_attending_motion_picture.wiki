@@ -40,7 +40,7 @@ Die CROP-Parameter sind wie folgt zu verstehen. Es handelt sich um 4 Zahlen mit 
     3. Zahl: Abstand des Bildausschnittes zum linken Rand des Gesamtbildes
     4. Zahl: Abstand des Bildausschnittes zum oberen Rand des Gesamtbildes
 
-In diesem Beispiel haben wir eine Film im 16/9-Format vorliegt, bei dem die Kreise in der weise breit gezogen sind, dass man sie nur dann als runde Kreise erkennen würde, wenn man den Film im 13,5/9-Format abgespielen würde. Zwei funktionierende Kommandozeilen sind hier zu sehen:
+Hier ein anderes Beispiel. Es handelt sich um einen Film, der im 16/9-Format vorliegt und bei dem die Kreise in der weise breit gezogen sind, dass man sie nur dann als runde Kreise erkennen würde, wenn man den Film im 13,5/9-Format abgespielen würde. Eine funktionierende Kommandozeile, mit der man ein Bild im 4/3- oder 16/9-Format erhält bei dem am Ende die Kreise wieder rund sind, ist hier zu sehen:
 
     /home/bin/film_bearbeiten.sh -rein roher_film.avi -raus feriger_film -schnitt 159.5-269 -idar 27/18 -std
 
