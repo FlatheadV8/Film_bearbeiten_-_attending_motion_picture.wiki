@@ -9,6 +9,8 @@ Es wird von mir hauptsächlich auf FreeBSD eingesetzt aber gelegentlich auch auf
 Ich bin bestrebt den Kode so zu gestalten, dass er auf allen BSD's und allen Linux'en laufen sollte.
 Wenn man die entsprechenden Programme installiert, sollte es ggf. auch auf einem Mac laufen.
 
+Seit der Version 1.2.0 kann man hiermit auch Filme erstellen, die auf dem iPad, iPad 2 und iPad mini abgespielt werden können. Hierfür ist nur der Parameter "-profil ipad" nötig.
+
 
 ## beispielhafte Parameterkombinationen
 
