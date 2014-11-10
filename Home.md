@@ -33,6 +33,7 @@ Die Option „-std“ formt die Bildpunkte in ein quadratischen Format um, das i
     /home/bin/film_bearbeiten.sh -rein Test.mkv -raus CCC10 -crop 202,200,0,2
     /home/bin/film_bearbeiten.sh -rein Test.mkv -raus CCC11 -skal 720x512 -crop 202,200,0,2
     /home/bin/film_bearbeiten.sh -rein Test.mkv -raus CCC12 -progress -quad -skal 214x120 -anr 1,7
+    /home/bin/film_bearbeiten.sh -rein Test.mkv -raus CCC13 -profil ipad
 
 Beim Einsatz der CROP-Option möchte man am Ende nur einen Ausschnitt vom Gesamtbild erhalten. Meistens setzt man diese Option ein, um lästige schwarze Streifen vom Bildrand zu entfernen.
 Die CROP-Parameter sind wie folgt zu verstehen. Es handelt sich um 4 Zahlen mit folgender Bedeutung:
